@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title">
+  <title id="title">Lê Phú — Data Science and Generative AI</title>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="240" rx="16"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#212655"/><stop offset=".35" stop-color="#61569c"/>
+      <stop offset=".63" stop-color="#e894a6"/><stop offset=".8" stop-color="#ffca9c"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#11162f"/><stop offset=".385" stop-color="#151938" stop-opacity=".96"/>
+      <stop offset=".64" stop-color="#282152" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#77679d"/><stop offset="1" stop-color="#1e2349"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe295" stop-opacity=".9"/><stop offset="1" stop-color="#ffa88d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lights" width="13" height="20" patternUnits="userSpaceOnUse">
+      <path stroke="#ffd7a5" stroke-width="2" d="M1 4h3m3 6h4m-9 6h2"/>
+      <path stroke="#a0a6ee" stroke-width="2" d="M8 4h3M1 10h3"/>
+    </pattern>
+    <path id="star" d="M0-5Q.6-.6 4 0Q.6.6 0 5Q-.6.6-4 0Q-.6-.6 0-5Z" fill="#fff2d7"/>
+    <path id="block" d="M0 0h16v-24h6v-16h16v26h8v-48h23v34h5v-10h11v22h6v-34h18v37h7v-17h14V0Z"/>
+    <g id="district">
+      <use xlink:href="#block" fill="#25274f"/>
+      <use xlink:href="#block" fill="url(#lights)" opacity=".45"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="url(#sky)"/>
+    <circle cx="690" cy="136" r="158" fill="url(#glow)"/>
+    <circle cx="690" cy="136" r="53" fill="#ffe4b0"/>
+    <g fill="#ffd4ca" opacity=".45">
+      <path d="M510 100h118l-64-3zm193 14h128l-69-3zm-93 16h86l-69-3zm97 8h136l-88-4zM826 83h135l-60-4z"/>
+    </g>
+    <g fill="#fff1d7">
+      <use xlink:href="#star" x="452" y="63"/><use xlink:href="#star" x="617" y="32"/>
+      <use xlink:href="#star" x="885" y="53"/>
+      <path d="M366 43h2v2h-2zm144-20h2v2h-2zm63 32h2v2h-2zm120-16h2v2h-2zm48 23h2v2h-2zm94-34h2v2h-2zm94 1h2v2h-2z"/>
+    </g>
+    <path d="M619 76q6-2 10 2q2-6 9-6m-33 14q4-1 7 2q1-4 6-5m30-24q4-2 6 1q2-4 6-4" fill="none" stroke="#3e365e" stroke-linecap="round" stroke-width="1.8"/>
+    <!-- Distant skyline -->
+    <g fill="#875e87" opacity=".6">
+      <use xlink:href="#block" transform="translate(400 196) scale(1.4 1.5)"/>
+      <use xlink:href="#block" transform="translate(578 196) scale(.9 .9)"/>
+      <use xlink:href="#block" transform="translate(688 196) scale(.9 1.1)"/>
+      <use xlink:href="#block" transform="translate(800 196) scale(1.4 1.55)"/>
+    </g>
+    <!-- Bitexco Financial Tower -->
+    <path fill="#393660" d="M526 194l-4-87q2-22 22-33q9 25 4 64l-4 56z"/>
+    <path fill="#ffa098" d="M544 76q10 28 3 68l-2-49z"/>
+    <path fill="#25274f" d="M519 106q21-7 44-3l-3 5-39 4z"/>
+    <path fill="url(#lights)" opacity=".6" d="M526 115h15v55h-15z"/>
+    <!-- Landmark 81 -->
+    <path fill="#282750" d="M763 193v-75h6V92h5V67h6V48h4V18h2v30h4v12h6v20h5v24h6v22h5v67z"/>
+    <path fill="#4a4375" d="M780 48h4v109h-4zm-11 45h4v83h-4zm22-32h3v91h-3zm10 44h4v71h-4z"/>
+    <path fill="none" stroke="#ffb398" stroke-width="1.5" d="M764 144v-26h6V92h5V67h6V49h3V32m3 23v90m-10-71v41m17-51v61"/>
+    <circle cx="785" cy="17" r="1.8" fill="#ffae90"/>
+    <g>
+      <use xlink:href="#district" transform="translate(405 196) scale(.9 1.25)"/>
+      <use xlink:href="#district" transform="translate(513 196) scale(1 .78)"/>
+      <use xlink:href="#district" transform="translate(637 196) scale(.74 .46)"/>
+      <use xlink:href="#district" transform="translate(731 196) scale(.9 .9)"/>
+      <use xlink:href="#district" transform="translate(838 196) scale(1.15 1.3)"/>
+    </g>
+    <path fill="#1b2044" d="M350 189l34-7 85 3 50-9 55 8 107 5 57-5 58 1 74-12 92 11v16H350z"/>
+    <path fill="url(#water)" d="M0 196h960v44H0z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#d099ad" opacity=".8" d="M487 203h65m38 4h38m130-4h82m-32 8h44m-273 9h54m100-4h45m89 6h86m-420 9h43"/>
+      <path stroke="#ffc6a4" stroke-width="2" d="M649 198h80m-73 4h50m7 0h22m-72 5h60m-80 5h35m8 0h19m-44 5h33m9 0h17m-48 7h40m-37 7h21"/>
+      <path stroke="#ffedbe" stroke-width="2" d="M681 200h23m-26 6h17m-22 6h11m5 11h6"/>
+    </g>
+    <path fill="#171d3e" d="M960 211l-92 16-82 6-51 7h225zM0 189l398 1 94 14 51 19 96 17H0z"/>
+    <rect width="960" height="240" fill="url(#shade)"/>
+    <g font-family="Arial, sans-serif">
+      <text x="49" y="126" fill="#fff9f3" font-size="88" letter-spacing="-3" font-weight="700">Lê Phú<tspan fill="#ffb39d">.</tspan></text>
+      <text x="54" y="173" fill="#deddfb" font-size="26">Data Science<tspan fill="#ffb39d">&#160;/&#160;</tspan>Generative AI</text>
+    </g>
+  </g>
+</svg>
